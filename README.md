@@ -1,6 +1,7 @@
 # SloppedDelugePlugins
 
 Plugins I slopped with claude/gemini to add/improve features in deluge.
+
 All of them have the clanker written readme's included in the respective folder.
 
 Licensed as Unlicense as it's all trained on stolen data anyways.
