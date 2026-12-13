@@ -16,4 +16,5 @@ Plugin list:
 
 shoutouts:
 my boy for the claude pro sub &lt;3
+
 Google for the free.99 yearly Gemini sub.
