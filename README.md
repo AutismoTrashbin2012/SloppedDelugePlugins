@@ -1,2 +1,19 @@
 # SloppedDelugePlugins
-shoutout my twin for the claude pro sub &lt;3
+
+Plugins I slopped with claude/gemini to add/improve features in deluge.
+All of them have the clanker written readme's included in the respective folder.
+
+Licensed as Unlicense as it's all trained on stolen data anyways.
+
+Plugin list:
+- deluge-stats-webgui
+    - Ports the stats plugin to webgui to use on seedboxes.
+- deluge-ratio
+    - A clean (and maybe slightly broken) total ratio display plugin.
+- deluge-tracker-list-fetcher
+    - A clone of the qBittorent tracker list download feature.
+ 
+
+shoutouts:
+my boy for the claude pro sub &lt;3
+Google for the free.99 yearly Gemini sub.
