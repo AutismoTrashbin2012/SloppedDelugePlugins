@@ -1,6 +1,6 @@
 # SloppedDelugePlugins
 
-Plugins I slopped with claude/gemini to add/improve features in deluge.
+Plugins I slopped with Claude/Gemini to add/improve features in deluge.
 
 All of them have the clanker written readme's included in their respective folders.
 
@@ -16,6 +16,7 @@ Plugin list:
  
 
 shoutouts:
-my boy for the claude pro sub &lt;3
+
+my boy for the Claude Pro sub &lt;3
 
 Google for the free.99 yearly Gemini sub.
