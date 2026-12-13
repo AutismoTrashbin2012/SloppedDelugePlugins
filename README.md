@@ -9,7 +9,7 @@ Licensed as Unlicense or whatever is the original license as it's all trained on
 Plugin list:
 - deluge-stats-webgui (fork of [deluge-stats](https://github.com/ianmartin/Deluge-stats-plugin))
     - Ports the stats plugin to webgui to use on seedboxes.
-- deluge-ratio (fork of [deluge-ratio](https://github.com/holocronweaver/deluge-ratio))))
+- deluge-ratio (fork of [deluge-ratio](https://github.com/holocronweaver/deluge-ratio))
     - A clean total ratio display plugin.
 - deluge-tracker-list-fetcher
     - A clone of the qBittorent tracker list download feature.
