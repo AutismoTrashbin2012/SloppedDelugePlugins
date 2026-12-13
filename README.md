@@ -2,7 +2,7 @@
 
 Plugins I slopped with claude/gemini to add/improve features in deluge.
 
-All of them have the clanker written readme's included in the respective folder.
+All of them have the clanker written readme's included in their respective folders.
 
 Licensed as Unlicense as it's all trained on stolen data anyways.
 
